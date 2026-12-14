@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "font-inspector",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "design",
+  "tags": [
+    "design",
+    "typography",
+    "fonts",
+    "opentype",
+    "glyphs",
+    "svg"
+  ],
+  "suggestedName": "font-inspector",
+  "name": {
+    "ja": "Font Inspector",
+    "en": "Font Inspector"
+  },
+  "description": {
+    "ja": "OpenType / TrueType / WOFF フォントのグリフ構造、ベジェ制御点、メトリクス、カーニング、SFNT テーブルをブラウザ上で検査・SVG 書き出しできるオープンソースツールです。",
+    "en": "An open-source OpenType, TrueType, and WOFF font & glyph inspector powered by opentype.js, featuring Bezier control-point anatomy, metric guides, kerning inspection, SFNT tables, and live type waterfalls."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "deploy/takoform-edge-v1/icon.svg"
+}
