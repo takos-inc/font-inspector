@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "path": "assets/index-C3DZ1qjj.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/font-inspector/8be020e8a83aa1892013ec230ba52ba4d5db5120/deploy/takoform-edge-v1/artifacts/assets/assets/index-C3DZ1qjj.js",
+      "sha256": "274d290e7446eeb8f7a2e42ac5ece45c1143fcaa02c65428f0ab05584b0a99e7",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/index-CAZM-T74.css",
+      "url": "https://raw.githubusercontent.com/takos-inc/font-inspector/8be020e8a83aa1892013ec230ba52ba4d5db5120/deploy/takoform-edge-v1/artifacts/assets/assets/index-CAZM-T74.css",
+      "sha256": "ef768ed7d29d8d3458cc7023b04f4f1970149ae10e8fa7e1141f5ee68eb66c49",
+      "mediaType": "text/css"
+    },
+    {
+      "path": "favicon.svg",
+      "url": "https://raw.githubusercontent.com/takos-inc/font-inspector/8be020e8a83aa1892013ec230ba52ba4d5db5120/deploy/takoform-edge-v1/artifacts/assets/favicon.svg",
+      "sha256": "aa3db1411ff06468a3809ca2043a3c57263b8ca450cf20521425aa0e573ffa5e",
+      "mediaType": "image/svg+xml"
+    },
+    {
+      "path": "fonts/Roboto-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/takos-inc/font-inspector/8be020e8a83aa1892013ec230ba52ba4d5db5120/deploy/takoform-edge-v1/artifacts/assets/fonts/Roboto-Regular.ttf",
+      "sha256": "56a45233d29f11b4dfb86d248e921939d115778f87325e7ae8cc108383d6664d",
+      "mediaType": "font/ttf"
+    },
+    {
+      "path": "index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/font-inspector/8be020e8a83aa1892013ec230ba52ba4d5db5120/deploy/takoform-edge-v1/artifacts/assets/index.html",
+      "sha256": "84e30b86d955a147b996d363f834300296455db7808ee3ba6574439bbc4eb5fd",
+      "mediaType": "text/html"
+    }
+  ]
+}
