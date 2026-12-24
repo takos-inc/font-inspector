@@ -89,6 +89,93 @@
             ]
           }
         ]
+      },
+      "deploy/takoform-edge-v2": {
+        "inputs": [
+          {
+            "name": "project_name",
+            "source": {
+              "kind": "capsule_name"
+            },
+            "role": "service_name",
+            "type": "string",
+            "format": "subdomain",
+            "label": {
+              "ja": "アプリ名",
+              "en": "App name"
+            },
+            "helper": {
+              "ja": "ワークスペース内で使うアプリの名前です。",
+              "en": "The name of this app in your workspace."
+            },
+            "advanced": true
+          },
+          {
+            "name": "assets_manifest_url",
+            "source": {
+              "kind": "module_default"
+            },
+            "type": "string",
+            "format": "url",
+            "label": {
+              "ja": "静的アセットマニフェストURL",
+              "en": "Static assets manifest URL"
+            },
+            "advanced": true
+          },
+          {
+            "name": "assets_manifest_sha256",
+            "source": {
+              "kind": "module_default"
+            },
+            "type": "string",
+            "label": {
+              "ja": "静的アセットマニフェストSHA-256",
+              "en": "Static assets manifest SHA-256"
+            },
+            "advanced": true
+          }
+        ],
+        "interfaces": [
+          {
+            "key": "launcher",
+            "name": "font-inspector.launcher",
+            "spec": {
+              "type": "interface.ui.surface",
+              "version": "1",
+              "document": {
+                "launcher": true,
+                "display": {
+                  "title": "Font Inspector"
+                }
+              },
+              "inputs": {
+                "url": {
+                  "source": "output",
+                  "outputName": "launch_url",
+                  "outputType": "url"
+                }
+              },
+              "access": {
+                "visibility": "workspace"
+              }
+            },
+            "bindingRequests": [
+              {
+                "key": "installer",
+                "subject": {
+                  "source": "installing_principal"
+                },
+                "permissions": [
+                  "ui.open"
+                ],
+                "delivery": {
+                  "type": "none"
+                }
+              }
+            ]
+          }
+        ]
       }
     }
   }
